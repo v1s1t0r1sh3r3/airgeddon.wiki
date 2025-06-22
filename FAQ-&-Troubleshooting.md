@@ -80,7 +80,14 @@ Once connected to the fake network, most devices and operating systems (Windows,
 
 For devices and operating systems that do not automatically open or ask for the captive portal one may need to open a browser to a non https:// (eg. http://example.com) page. Going to an https:// page (google.com, facebook.com, etc...) will not work and is normal because they are https:// by default and do not support http://.
 
-The reason for this behaviour is that to trigger a captive portal for SSL/TLS (https://) pages, an SSL/TLS certificate is needed at the portal. And the free self-signed certificates are not an option due to the warning messages they generate when a page using them is visited making the captive portal untrusted. The free Let's Encrypt 90 days valid SSL/TLS certificate is also not an option due to the constant need for renewal and the maintenance required. So `airgeddon` staff decided to let it as it is. It's better to have a "page not shown" error than an "insecure page warning" message shown because of a self-signed SSL/TLS certificate. But of course, you can customize your captive portal to set a certificate if you want, more info about it [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#can-the-evil-twin-captive-portal-page-be-customized-if-so-how).
+The reason for this behaviour is that to trigger a captive portal for SSL/TLS (https://) pages, an SSL/TLS certificate is needed at the portal. And the free self-signed certificates are not an option due to the warning messages they generate when a page using them is visited making the captive portal untrusted.
+
+As a solution, there is now an **optional paid plugin** available: the [HTTPS Captive Portal plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal). It enables serving the captive portal over HTTPS with a **legitimate certificate**, avoiding security warnings.  
+Access is restricted to GitHub sponsors with an active monthly sponsorship of $10 or higher, and the plugin is valid for 3 months per certificate cycle.
+
+**Motivation**: The plugin has real maintenance costs (domain + cert) and your sponsorship also helps support the `airgeddon` project so it can remain open source and free.
+
+But of course, you can still customize your captive portal manually to set a certificate if you want, more info about it [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#can-the-evil-twin-captive-portal-page-be-customized-if-so-how).
 
 ____
 

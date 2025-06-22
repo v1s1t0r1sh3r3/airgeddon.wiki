@@ -82,8 +82,7 @@ For devices and operating systems that do not automatically open or ask for the 
 
 The reason for this behaviour is that to trigger a captive portal for SSL/TLS (https://) pages, an SSL/TLS certificate is needed at the portal. And the free self-signed certificates are not an option due to the warning messages they generate when a page using them is visited making the captive portal untrusted.
 
-As a solution, there is now an **optional paid plugin** available: the [HTTPS Captive Portal plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal). It enables serving the captive portal over HTTPS with a **legitimate certificate**, avoiding security warnings.  
-Access is restricted to GitHub sponsors with an active monthly sponsorship of $10 or higher, and the plugin is valid for 3 months per certificate cycle.
+As a solution, there is now an **optional paid plugin** available: the [HTTPS Captive Portal plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal). It enables serving the captive portal over HTTPS with a **legitimate certificate**, avoiding security warnings. Access is restricted to GitHub sponsors with an active monthly sponsorship of $10 or higher, and the plugin is valid for 3 months per certificate cycle.
 
 **Motivation**: The plugin has real maintenance costs (domain + cert) and your sponsorship also helps support the `airgeddon` project so it can remain open source and free.
 

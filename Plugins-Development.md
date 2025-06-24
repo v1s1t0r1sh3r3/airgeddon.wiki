@@ -191,6 +191,11 @@ If you have problems during your plugin development, please consider to contact 
 
 **Don't open an issue for this! Remember that we are not going to teach you about how to be a developer!**
 
+##### 4.3 Plugins Bounty
+
+There's also a new initiative available on the [Discord] server called *Plugins Bounty*, where users with good ideas for plugins but limited time or coding skills can propose them and offer a small financial reward. Developers interested in collaborating can respond, negotiate the conditions, and, if both parties agree, carry out the development privately. Keep in mind that this is a community-driven arrangement, airgeddon and its staff are not involved in the deals or the money.
+
+
 [Missing Dependencies]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/dev/plugins/missing_dependencies.sh
 [Plugins System]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20System
 [Plugin Creation Template]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/dev/plugins/plugin_template.sh

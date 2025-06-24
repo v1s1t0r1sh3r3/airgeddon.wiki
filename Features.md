@@ -19,6 +19,8 @@
   - Optional MAC spoofing for all Evil Twin attacks
   - Optional advanced captive portal including vendor logos
   - Controls to check if the clients are active on the fake network or if they accessed the captive portal
+  - ESSID stripping using invisible char to bypass Apple SSID grouping in Evil Twin attacks
+  - SSL/TLS supported for the captive portal (available via [sponsor-only](https://github.com/sponsors/v1s1t0r1sh3r3) [plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal))
 - WPS features
   - WPS scanning (wash). Self parameterization to avoid *"bad fcs"* problem
   - Custom PIN association (bully and reaver)

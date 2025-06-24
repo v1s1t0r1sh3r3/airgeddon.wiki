@@ -181,11 +181,11 @@ Here you can find some tips about how to get help on development.
 
 `airgeddon` has some mechanisms to avoid errors during plugins development. It can detect if you try to "hook" a non existing function and an error will be shown.
 
-If you try to "hook" to perform same action over a function (prehook for example) from two different plugins, `airgeddon` will show you an error alerting you about that untenable situation.
+If you try to "hook" to perform same action over a function (prehook for example) from two different plugins, `airgeddon` will show you an error alerting you about that untenable situation. From `airgeddon>=11.51`, the only functions not affected by this security check are those containing "hookable" in their names, as they were specifically created to simplify hooking for common tasks, such as modifying language strings (for example, the _hookable_for_languages_ function).
 
 Remember that it is a good practice to always encode your plugin file using UTF-8 and keeping Linux ending lines style (use _LF_ and never _CRLF_). If you edit your `.sh` plugin file from Windows O.S. maybe you could be using _CRLF_ as line ending line style and of course that will generate errors during the execution. It's recommended to develop using Linux O.S. to avoid errors.
 
-##### 3.2 Help on Development
+##### 4.2 Help on Development
 
 If you have problems during your plugin development, please consider to contact us on [IRC] channel or [Discord] server. More info at Wiki [Contact Section]. The staff can guide you or give you advice about what to do or which function should be modified for your plugin, but in no case we are going to develop for you.
 

@@ -22,6 +22,7 @@
   - ESSID stripping using invisible char to bypass Apple SSID grouping in Evil Twin attacks
   - Enhanced captive portal behavior to prevent "suspicious network" warnings on Samsung devices
   - SSL/TLS supported for the captive portal (available via [sponsor-only](https://github.com/sponsors/v1s1t0r1sh3r3) [plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal))
+  - Captive portal easily customizable via plugin system (e.g., excellent ["customportals"](https://github.com/xpz3/airgeddonplugins) plugin available)
 - WPS features
   - WPS scanning (wash). Self parameterization to avoid *"bad fcs"* problem
   - Custom PIN association (bully and reaver)

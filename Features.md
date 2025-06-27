@@ -8,8 +8,10 @@
 - Offline password decrypting on WPA/WPA2 captured files for personal networks (Handshakes and PMKIDs) using dictionary, bruteforce and rule based attacks with aircrack, crunch and hashcat tools. Enterprise networks captured password decrypting based on john the ripper, crunch, asleap and hashcat tools. GPU and CPU support available for hashcat.
 - Decloak of hidden ESSID networks
   - Decloak using deauthentication attacks
-  - Decloak using dictionary-based methods
-- WPA3 online dictionary attack ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based) 
+  - Decloak using dictionary-based method
+- WPA3
+  - WPA3 online dictionary attack ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based) 
+  - WPA3 Dragon Drain DoS  ([plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) based) 
 - Evil Twin attacks (Rogue AP) - WPA/WPA2/WPA3
   - Only Rogue/Fake AP mode to sniff using external sniffer (Hostapd + DHCP + DoS)
   - Simple integrated sniffing (Hostapd + DHCP + DoS + Ettercap)

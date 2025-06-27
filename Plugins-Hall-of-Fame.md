@@ -45,6 +45,15 @@ ____
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver, multiple interface on evil-twin attack, etc)
 - _Update status_: ⚠️ There are different branches for different airgeddon versions. Some plugins have already been updated to work with the latest release, but others may still be outdated. Use them with caution, as they could affect certain functionalities until fully updated.
 ____
+<img src="https://avatars.githubusercontent.com/u/182374732?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
+
+ - _Plugin name_: **WPA3 Dragon Drain DoS plugin**
+ - _Description_: A plugin to perform a WPA3 Dragon Drain DoS attack
+ - _Author/s_: [Janek79ax]
+ - _Link_: [WPA3 Dragon Drain DoS plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin)
+ - _Staff comments_: Useful plugins to attack WPA3 networks to cause DoS. This weakness primarily affects first-generation WPA3 routers and any devices that have not yet been patched against the Dragonblood family of vulnerabilities.
+- _Update status_: ✅ Fully updated to be used with the latest version from master branch.
+____
 <img src="https://avatars0.githubusercontent.com/u/45725677?s=460&u=58e6515ddd2e224da7d5614ff2f3db2dd316214f&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
  - _Plugin name_: **Multiple plugins**
@@ -60,6 +69,7 @@ ____
 [KeyofBlueS]: https://github.com/KeyofBlueS
 [xpz3]: https://github.com/xpz3
 [QianSong1]: https://github.com/QianSong1
+[Janek79ax]: https://github.com/Janek79ax
 [Discord]: https://discord.gg/sQ9dgt9
 [IRC]: https://web.libera.chat/
 [@OscarAkaElvis]: https://twitter.com/OscarAkaElvis

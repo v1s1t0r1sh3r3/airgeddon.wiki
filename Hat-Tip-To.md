@@ -4,8 +4,7 @@
 - [USUARIONUEVO] for helping to improve the script, suggestions about new features and for the support received adding it to [Wifislax]
 - **El padrino** and [cLn] for Catalan translations
 - [Luan] for Portuguese translations
-- [MiAl] for Russian translations
-- [xS13rra] for Russian translations
+- [MiAl] and [xS13rra] for Russian translations
 - [xtonousou] for Greek translations, beta testing, suggestions, the help received fixing code warnings and other stuff
 - [salu90] for Italian translations
 - [rdcdt1] for French translations

@@ -24,7 +24,7 @@
 - [BoBeR182] and [Narrat] for helping on maintenance of airgeddon's Arch AUR package and other AUR dependencies packages
 - [masi] for help received on development, testing and being a friend of an alien
 - [Zcb] for Chinese translations
-- [Necrokefalos] and [Altair47] for Greek translations
+- [Necrokefalos], [Altair47] and [Artemisia Prifti] for Greek translations
 - [OscarAkaElvis] for allowing me to own his body when I visit the earth
 
 #### Others
@@ -115,3 +115,4 @@
 [r4ulcl]: https://github.com/r4ulcl
 [Necrokefalos]: https://github.com/Necrokefalos
 [Altair47]: https://github.com/Altair47
+[Artemisia Prifti]: https://github.com/artemisia47

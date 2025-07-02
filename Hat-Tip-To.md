@@ -2,9 +2,9 @@
 
 - [kcdtv] for French translations, beta testing, suggestions about new features and support received since the beginning
 - [USUARIONUEVO] for helping to improve the script, suggestions about new features and for the support received adding it to [Wifislax]
-- **El padrino** and [cLn] for Catalan translations
+- "El padrino"" and [cLn] for Catalan translations
 - [Luan] for Portuguese translations
-- [MiAl] and [xS13rra] for Russian translations
+- xS13rra and [MiAl] for Russian translations
 - [xtonousou] for Greek translations, beta testing, suggestions, the help received fixing code warnings and other stuff
 - [salu90] for Italian translations
 - [rdcdt1] for French translations
@@ -104,7 +104,6 @@
 [sbrun]: https://github.com/sbrun
 [cjb900]: https://github.com/cjb900
 [AkumaBiNoTori]: https://github.com/AkumaBiNoTori
-[xS13rra]: https://github.com/xS13rra
 [BoBeR182]: https://github.com/BoBeR182
 [masi]: https://github.com/masipro
 [noraj]: https://github.com/noraj

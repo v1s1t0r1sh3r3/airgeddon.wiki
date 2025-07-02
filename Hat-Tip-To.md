@@ -2,7 +2,7 @@
 
 - [kcdtv] for French translations, beta testing, suggestions about new features and support received since the beginning
 - [USUARIONUEVO] for helping to improve the script, suggestions about new features and for the support received adding it to [Wifislax]
-- "El padrino"" and [cLn] for Catalan translations
+- El padrino and [cLn] for Catalan translations
 - [Luan] for Portuguese translations
 - xS13rra and [MiAl] for Russian translations
 - [xtonousou] for Greek translations, beta testing, suggestions, the help received fixing code warnings and other stuff

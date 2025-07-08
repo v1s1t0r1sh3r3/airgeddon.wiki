@@ -25,7 +25,7 @@ Users' rating | Gen | Chipset | Adapter/s using it | Band/s | Type | Link/s to B
 :neutral_face: | Wifi5 | Intel L716NA02 | Intel Wireless-AC 9560 card | 2.4Ghz / 5Ghz | PCIe | [Amazon](https://amzn.to/3iBPb62) / [Aliexpress](https://s.click.aliexpress.com/e/_oDvRORV) | |
 :neutral_face: | Wifi4 | Realtek RTL8723BE | Realtek RTL8723BE card | 2.4Ghz | PCIe | [Amazon](https://amzn.to/3JHgNof) / [Aliexpress](https://s.click.aliexpress.com/e/_oFHrKSF) | |
 
-Of course, there are more compatible and fully working chipsets, these are only some examples. Moreover, there are more cards and devices using the chipsets listed here as well. We list only some examples of cards to buy which are using fully working [VIF] (Virtual Interface Functionality) capable chipsets.
+Of course, there are more compatible and fully working chipsets, these are only some examples. Moreover, there are more cards, adapters and devices using the chipsets listed here as well. We list only some examples of cards to buy which are using fully working [VIF] (Virtual Interface Functionality) capable chipsets.
 
 ## Greylist
 

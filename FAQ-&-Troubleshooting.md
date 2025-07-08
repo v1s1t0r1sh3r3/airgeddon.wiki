@@ -28,7 +28,7 @@ VIF (Virtual Interface Functionality) is the ability to split one physical card 
 
 To check manually if your card is supporting VIF, launch this command `sudo iw list | grep "Supported interface modes" -A 8` (this command is case sensitive and typed wrong will result in the wrong output or none at all) and you should see in the output AP/VLAN (just AP is not enough), otherwise, your card is not supporting the required VIF. There are some reasons: hardware limitation, airmon-ng compatibility and available drivers.
 
-Some Realtek (RTL) chipsets are non-VIF capable and not recommended for wireless hacking. Don't confuse them with Ralink chipsets (RT), these last are usually VIF capable and recommended. Check the list of fully working VIF capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
+Some Realtek (RTL) chipsets are non-VIF capable and not recommended for wireless hacking. Don't confuse them with Ralink chipsets (RT), these last are usually VIF capable and recommended. Check the list of fully working VIF capable chipsets/cards/adapters [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
 
 If you have more than one wifi card and neither support VIF and or are a blacklisted card or chipset but at least one supports AP mode and both support monitor mode you can try using this [plugin](https://github.com/xpz3/airgeddonplugins/blob/main/multint.sh) to use 2 cards in `airgeddon` instead of one VIF capable card. One for the fake AP and another to perform DoS. Information on using plugins can be found [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20System).
 
@@ -166,7 +166,7 @@ This is a common limitation of virtual machines (VMs) and is not specific to `ai
 
 To overcome this limitation, it is recommended to use a compatible external USB wifi adapter that supports monitor mode, packet injection and [VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif). USB wifi adapters can be passed through directly to the VM, allowing `airgeddon` to interact with the wireless interface as needed. Be sure to configure USB passthrough in your virtualization software and check that your system recognizes the adapter correctly setting the appropriate USB speed in the VM configuration.
 
-Check the list of fully working VIF (Virtual Interface Functionality) capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
+Check the list of fully working VIF (Virtual Interface Functionality) capable chipsets/cards/adapters [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
 
 ____
 

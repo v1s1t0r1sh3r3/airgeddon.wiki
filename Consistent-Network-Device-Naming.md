@@ -23,7 +23,7 @@ Just add `net.ifnames=0 biosdevname=0` to your existing options keeping what you
 
 Now just need to apply changes following the last point of this section.
 
-__After modification, to apply changes (IT WILL NOT BE EFFECTIVE WITHOUT THIS LAST STEP!!)__
+⚠️ __After modification, to apply changes (IT WILL NOT BE EFFECTIVE WITHOUT THIS LAST STEP!!)__
 
 After modifying the `/etc/default/grub` file, execute `update-grub` and then reboot or directly reboot if you modified `/boot/cmdline.txt` as explained above (used usually for Raspberries). After that, your wireless interface cards will be named again as always (_wlan0_, _wlan1_, etc.) and you'll be able to make them work correctly in `airgeddon`.
 

@@ -12,7 +12,7 @@ For example, let's suppose that you saw during dependencies check this message:
 
 `dhcpd .... Error (Possible package name: isc-dhcp-server / dhcp-server / dhcp)`
 
-It means you are missing the command/binary `dhcpd` and `airgeddon` suggested the package you need to install could be named `isc-dhcp-server`, `dhcp-server`, or `dhcp`. The name of the package depends on your Linux distribution. Remember that `airgeddon` is compatible with many of them. See the list of supported and tested Linux distros [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Compatibility).  
+It means you are missing the command/binary `dhcpd` and `airgeddon` suggested the package you need to install could be named `isc-dhcp-server`, `dhcp-server`, or `dhcp`. The name of the package depends on your Linux distribution. Remember that `airgeddon` is compatible with many of them. See the list of supported and tested Linux distributions [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Compatibility).  
 
 Now let's suppose that you are running Ubuntu Linux. It is a Debian-based Linux distribution, so you should try installing it using the `apt` command. For Debian based, the correct package name is `isc-dhcp-server`. So, it's as simple as launching this command to install the dependency: `sudo apt install isc-dhcp-server`.
 

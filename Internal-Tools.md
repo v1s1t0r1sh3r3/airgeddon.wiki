@@ -18,7 +18,7 @@ It seems there are different versions of the `arping` command. There is a versio
 
 ##### Important tips about ccze
 
-`ccze` decreases performance. It is NOT recommended for **arm** devices.
+`ccze` decreases performance. It is NOT recommended for some **arm** devices.
   * Version 9.0 or later
     * Disable from menu, now called extended colorization, it can also be disabled setting `AIRGEDDON_EXTENDED_COLORS=false` in options file (check [Options] section for further info)
   * Version 7.2 or later

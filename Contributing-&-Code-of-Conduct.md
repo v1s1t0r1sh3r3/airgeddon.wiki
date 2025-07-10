@@ -21,7 +21,7 @@ If you enjoyed the script and found it useful, you can support the project makin
 
 Another way to contribute is buying some merchandising (mugs, T-shirts, etc.). A little portion of each payment (after deducting material, printing and shipping) will be to support the project. Check the [merchandising-online-shop].
 
-Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or directly donate using any of the following methods:
+Check the [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r3) or directly donate using any of the following methods:
 
 <table>
   <tr>

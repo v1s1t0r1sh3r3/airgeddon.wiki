@@ -105,9 +105,9 @@ Check the [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r
 
  - Thanks to [hmmlaple](https://github.com/hmmlaple) (GitHub account disappeared) (Twitter X [@hmmlopl](https://twitter.com/hmmlopl)) and [codythebeast89](https://github.com/codythebeast89) for their one shot sponsorships
 
- - Thanks to [Kaliscandinavia](https://github.com/kaliscandinavia) (Twitter X [@kaliscandinavia](https://x.com/kaliscandinavia)) for his monthly support during a whole year.
+ - Thanks to [Kaliscandinavia](https://github.com/kaliscandinavia) (Twitter X [@kaliscandinavia](https://x.com/kaliscandinavia)) and [codythebeast89](https://github.com/codythebeast89) (Twitter X [@codythebeast89](https://x.com/codythebeast89)) for their monthly support during a whole year.
 
- - Thanks again to [codythebeast89](https://github.com/codythebeast89) (Twitter X [@codythebeast89](https://x.com/codythebeast89)) for his monthly support during a whole year.
+ - Thanks to [Furrycoder](https://github.com/Furrycoder) for his monthly support.
 
 To be here, you must collaborate [sponsoring the project](https://github.com/sponsors/v1s1t0r1sh3r3).
 

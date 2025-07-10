@@ -1,6 +1,6 @@
 ##### Important tips about hashcat
 
-`hashcat` is used by `airgeddon` to perform various attacks against captured files using the **CPU**. In order to execute it you'll need to install an **OpenCL** runtime compatible with your hardware.
+`hashcat` is used by `airgeddon` to perform various attacks against captured files, leveraging the **GPU** when available for faster performance. If no compatible **GPU** is found, it will fall back to using the **CPU**. In order to execute it, you'll need to install an **OpenCL** runtime compatible with your hardware.
 
 If your `hashcat` version is 3.40 or higher, you'll need in addition the package called hashcat-utils. `airgeddon` will do the required check before using it.
 

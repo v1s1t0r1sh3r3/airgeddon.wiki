@@ -54,6 +54,15 @@ ____
  - _Staff comments_: Useful plugins to attack WPA3 networks to cause DoS. This weakness primarily affects first-generation WPA3 routers and any devices that have not yet been patched against the Dragonblood family of vulnerabilities.
 - _Update status_: ✅ Fully updated to be used with the latest version from master branch.
 ____
+<img src="https://avatars2.githubusercontent.com/u/17899365?s=400&u=5ac100b245b38d50f84efccef2a972722e1da04a&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
+
+ - _Plugin name_: **HTTPS captive portal**
+ - _Description_: A plugin to modify the captive portal configuration to serve it over HTTPS using a valid and trusted certificate
+ - _Author/s_: [v1s1t0r]
+ - _Link_: [HTTPS Captive Portal Plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal) (developed by `airgeddon` staff, it's a paid plugin that requires special access to the repository)
+ - _Staff comments_: This plugin is copyrighted, is not open source. To access the repository, it's needed to be subscribed to the airgeddon's $10/month sponsorship plan or higher. More info at [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r3)
+ - _Update status_: ✅ Fully updated to be used with the latest version from master branch
+____
 <img src="https://avatars0.githubusercontent.com/u/45725677?s=460&u=58e6515ddd2e224da7d5614ff2f3db2dd316214f&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
  - _Plugin name_: **Multiple plugins**
@@ -62,17 +71,6 @@ ____
  - _Link_: [Multiple plugins](https://github.com/KeyofBlueS/airgeddon-plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc)
  - _Update status_: ❌ They have not been updated for several versions. These plugins were designed for version 10.x, but using them with version 11.x of airgeddon may disrupt certain functionalities. Therefore, their use is not recommended until the author updates them.
-____
-
-<img src="https://avatars2.githubusercontent.com/u/17899365?s=400&u=5ac100b245b38d50f84efccef2a972722e1da04a&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
-
- - _Plugin name_: **HTTPS captive portal**
- - _Description_: A plugin to modify the captive portal configuration to serve it over HTTPS using a valid and trusted certificate
- - _Author/s_: [v1s1t0r]
- - _Link_: [HTTPS Captive Portal Plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal) (developed by `airgeddon` staff, it's a paid plugin that requires special access to the repository)
- - _Staff comments_: This plugin is copyrighted, is not open source. To access the repository, it's needed to be subscribed to the $10/month sponsorship plan or higher. More info here: [airgeddon sponsorships](https://github.com/sponsors/v1s1t0r1sh3r3)
- - _Update status_: ✅ Fully updated to be used with the latest version from master branch
-____
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3
 [OscarAkaElvis]: https://github.com/OscarAkaElvis

@@ -46,7 +46,7 @@
 - [Kali] team for adding airgeddon to their repositories and specially to [g0tmi1k] and [sbrun]
 - The [Hack&Beers] and [H-c0n] managers for letting me promote `airgeddon` on their events
 - The staff of the [Ermine] tool for their contribution donating free use of their awesome statifier tool used in the [WPA3 online attack plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) to make executable portable
-- Fr4nk Solo for sharing information in spanish about airgeddon on his [YouTube channel]
+- [Fr4nk Solo] for sharing information in spanish about airgeddon on his [YouTube channel]
 - [r4ulcl] for his awesome [WifiChallenge Lab] and the `airgeddon` integration in [CWP] certification
 
 <!-- URLs -->
@@ -114,3 +114,4 @@
 [Necrokefalos]: https://github.com/Necrokefalos
 [Altair47]: https://github.com/Altair47
 [Artemisia Prifti]: https://github.com/artemisia47
+[Fr4nk Solo]: https://github.com/Fr4nk-Solo

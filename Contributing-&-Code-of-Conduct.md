@@ -8,7 +8,7 @@ You can contribute to airgeddon by
 - Adding pins and improving the database for WPS
 - Testing and sending feedback
 - Developing plugins
-- Donating
+- Donating or sponsoring
 - Buying merchandising
 - Discord Server Boosting
 - Just adding a star to our Github project

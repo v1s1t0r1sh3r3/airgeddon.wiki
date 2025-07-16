@@ -29,6 +29,7 @@ It can run on any architecture (armel, armhf, arm64, i386, and amd64) and on any
 - OpenSUSE Leap 42.1 or higher
 - Parrot Security 2.2.1 or higher and arm versions (Raspberry Pi)
 - Pentoo 2019.x or higher
+- Puppy 10.0.11 or higher
 - Raspberry Pi OS 7 (Wheezy) or higher (Raspberry Pi)
 - Red Hat 7 (Maipo) or higher
 - Ubuntu/Xubuntu 15.10 or higher

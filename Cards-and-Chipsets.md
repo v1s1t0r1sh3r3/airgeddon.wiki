@@ -40,6 +40,7 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
  - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_
+ - Realtek RTL8852BE <- _present integrated in some laptops (2.4Ghz / 5Ghz - PCIe)_
 
 Some drivers repositories for the greylisted cards/adapters are (_use at your own risk, we still recommend to get a card from the whitelist instead_):
 
@@ -48,6 +49,7 @@ Some drivers repositories for the greylisted cards/adapters are (_use at your ow
 * https://github.com/RinCat/RTL88x2BU-Linux-Driver
 * https://github.com/aircrack-ng/rtl8188eus
 * https://github.com/kimocoder/realtek_rtwifi
+* https://github.com/lwfinger/rtw89
 
 ## Blacklist
 

@@ -5,7 +5,7 @@
  iw          | iw                    | &#8901; | awk           | awk \| gawk                     
  airmon-ng   | aircrack-ng           | &#8901; | airodump-ng   | aircrack-ng                     
  aircrack-ng | aircrack-ng           | &#8901; | xterm \| tmux | xterm \| tmux                   
- ip          | iproute2 \| busybox   | &#8901; | lspci         | pciutils                        
+ ip          | iproute2              | &#8901; | lspci         | pciutils                        
  ps          | procps \| procps-ng   | &#8901; |               |                                 
 
 Without the tools above, airgeddon **won't work** at all.

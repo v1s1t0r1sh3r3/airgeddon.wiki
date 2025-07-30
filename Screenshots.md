@@ -26,7 +26,7 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 
 **View of the advanced captive portal from an Android client**
 
-[![Screenshot13]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs13.png)
+[![Screenshot13]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/airgeddon_scrs13.png)
 
 **WPS attacks menu**
 

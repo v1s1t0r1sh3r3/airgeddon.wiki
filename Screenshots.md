@@ -24,7 +24,7 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 
 [![Screenshot12]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs12.png)
 
-**View of the advanced captive portal from an Android client**
+**View of the advanced captive portal from an Android client** (_powered by [HTTPS Captive Portal plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal)] enabling SSL/TLS for the captive portal. Plugin available only for [GitHub Sponsors](https://github.com/sponsors/v1s1t0r1sh3r3)_)
 
 [![Screenshot13]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs13.png)
 

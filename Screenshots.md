@@ -26,7 +26,7 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 
 **View of the advanced captive portal from an Android client** (_powered by [HTTPS Captive Portal plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal)] enabling SSL/TLS for the captive portal. Plugin available only for [GitHub Sponsors](https://github.com/sponsors/v1s1t0r1sh3r3)_)
 
-[![Screenshot13]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/airgeddon_scrs13.png)
+[![Screenshot13]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs13.png)
 
 **WPS attacks menu**
 
@@ -69,5 +69,5 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 [Screenshot10]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs10.png "Options menu"
 [Screenshot11]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs11.png "Personal Offline decryption menu"
 [Screenshot12]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs12.png "Evil Twin captive portal attack (Hostapd + DHCP + DoS + Dnsmasq + Lighttpd)"
-[Screenshot13]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/airgeddon_scrs13.png "View of the captive portal from an Android client"
+[Screenshot13]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs13.png "View of the captive portal from an Android client"
 [Screenshot14]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs14.png "WEP attacks menu"

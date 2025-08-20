@@ -4,6 +4,8 @@ In the whitelist, you'll find the most recommended options, including direct pur
 
 _Rating legend_: --- Best --- :heart_eyes: :smile: :relaxed: :neutral_face: :disappointed: --- Worst ---
 
+> ⚠️ **Note:** It is important to note that, due to an existing bug in the Linux kernel and until further notice, kernel version 6.1 must be used for the proper functioning of the VIF capability. Any later kernel version will cause this to malfunction, as explained [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#why-my-vif-capable-wireless-adapter-is-not-deauthing-correctly-only-during-evil-twin-attacks).
+
 ## Whitelist
 
 __Ordered by users' rating, some known compatible and fully working VIF capable chipsets/cards (Whitelist, recommended)__:

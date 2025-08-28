@@ -135,7 +135,7 @@ ____
 This happens due to your xterm configuration. It has a very easy fix. Edit `/etc/X11/app-defaults/XTerm` file and add this line to the end of the file:
 
 ```
-xterm*faceName: DejaVu Sans Mono:antialias=True:pixelsize=10
+XTerm*faceName: DejaVu Sans Mono:antialias=True:pixelsize=10
 ```
 
 ____

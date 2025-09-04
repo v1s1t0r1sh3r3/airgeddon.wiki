@@ -2,7 +2,7 @@ For some Linux distributions like Ubuntu, Debian, and Parrot OS, the default nam
 
 __How to know if I am affected?__
 
-If you see your wireless card named as ´wlx00c0ca9208dc` or any similar name, yeah you are affected and probably you'll face some issues using `airgeddon` while changing the mode of your card (it can happen depending on your airmon-ng version) or using some airgeddon features. It's better to have them using the classic naming style also called _Legacy Naming Scheme_ (`wlan0`, `wlan1`, etc.). From `airgeddon>=11.20` there is an integrated check showing a warning and the recommendation for the change upon interface selection.
+If you see your wireless card named as `wlx00c0ca9208dc` or any similar name, yeah you are affected and probably you'll face some issues using `airgeddon` while changing the mode of your card (it can happen depending on your airmon-ng version) or using some airgeddon features. It's better to have them using the classic naming style also called _Legacy Naming Scheme_ (`wlan0`, `wlan1`, etc.). From `airgeddon>=11.20` there is an integrated check showing a warning and the recommendation for the change upon interface selection.
 
 __How to change them to the classic names style?__
 

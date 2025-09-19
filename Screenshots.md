@@ -28,6 +28,10 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 
 [![Screenshot13]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs13.png)
 
+**WPA3 attacks menu** (_powered by [WPA3 Dragon Drain plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) and [WPA3 online dictionary attack plugin](https://github.com/OscarAkaElvis/airgeddon-plugins)_
+
+[![Screenshot15]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/mana/imgs/wiki/airgeddon_scrs15.png)
+
 **WPS attacks menu**
 
 [![Screenshot6]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs6.png)

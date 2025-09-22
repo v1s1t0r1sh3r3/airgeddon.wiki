@@ -10,6 +10,7 @@
   - Decloak using deauthentication attacks
   - Decloak using dictionary-based method
 - WPA3
+  - Downgrade attack over WPA2/WPA3 Transitional networks (Mixed mode)
   - WPA3 online dictionary attack ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based) 
   - WPA3 Dragon Drain DoS  ([plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) based) 
 - Evil Twin attacks (Rogue AP) - WPA/WPA2/WPA3
@@ -43,7 +44,7 @@
 - WEP attacks:
   - All-in-One attack (combining different techniques: Chop-Chop, Caffe Latte, ARP Replay, Hirte, Fragmentation, Fake association, etc.)
   - Besside-ng attack
-- Adaptation of WPA2 attacks to work with WPA2/WPA3 networks working in "Mixed Mode"
+- Adaptation of WPA2 attacks to work with WPA2/WPA3 Transitional networks (Mixed mode)
 - Compatibility with many Linux distributions (see [Requirements] section)
 - Easy targeting and selection in every section
 - Drag and drop files on console window for entering file paths or autocomplete using tab key on every path input for easier use

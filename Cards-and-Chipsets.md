@@ -34,16 +34,16 @@ Of course, there are more compatible and fully working chipsets, these are only 
 __Ordered alphabetically, VIF capable chipsets but they are giving some problems and depending on driver and kernel can work. They require patched drivers (Greylist, not recommended)__:
 
  - Atheros AR9170 <- _present in TP-Link TL-WN822N v1 (2.4Ghz - USB)_
- - Intel AX201 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
- - Realtek RTL8187 <- _present in Alfa AWUS036H / Alfa AWUS036EW (2.4Ghz - USB)_
+ - Intel AX201 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4D2pX4F)
+ - Realtek RTL8187 <- _present in Alfa AWUS036H / Alfa AWUS036EW (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3o7cWFV)
  - Realtek RTL8188FU/FV/FTV <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
- - Realtek RTL8188GU <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
- - Realtek RTL8811AU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_
- - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_
- - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_
- - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_
- - Realtek RTL8852BE <- _present integrated in some laptops (2.4Ghz / 5Ghz - PCIe)_
- - Realtek RTL8912AU <- _present in Fenvi BE6500M (2.4Ghz / 5Ghz / 6Ghz - USB)_
+ - Realtek RTL8188GU <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3Yyz9Jt)
+ - Realtek RTL8811AU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4lpPnOR)
+ - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c2Jvjy2j)
+ - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4NlGTaR)
+ - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3gAaVtV)
+ - Realtek RTL8852BE <- _present integrated in some laptops (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3aXtHiR)
+ - Realtek RTL8912AU <- _present in Fenvi BE6500M (2.4Ghz / 5Ghz / 6Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4S2INkF)
 
 Some drivers repositories for the greylisted cards/adapters are (_use at your own risk, we still recommend to get an adapter from the whitelist instead_):
 

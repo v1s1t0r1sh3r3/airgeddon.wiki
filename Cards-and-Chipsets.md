@@ -42,6 +42,7 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
  - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c2Jvjy2j)
  - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4NlGTaR)
  - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3gAaVtV)
+ - Realtek RTL8851BU <- _present in Edup AX900 (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3mqZt4T)
  - Realtek RTL8852BE <- _present integrated in some laptops (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3aXtHiR)
  - Realtek RTL8912AU <- _present in Fenvi BE6500M (2.4Ghz / 5Ghz / 6Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4S2INkF)
 

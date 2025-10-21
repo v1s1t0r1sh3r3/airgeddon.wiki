@@ -62,7 +62,6 @@ __Ordered alphabetically, chipsets with known problems or non-VIF capable chipse
 
  - Intel Centrino Advanced-N 6205 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
  - MediaTek MT7601U <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
- - MediaTek MT7921 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8188EU/S <- _present in Alfa AWUS036NHV / TP-Link TL-WN722N v2/v3 (2.4Ghz - USB)_
  - Realtek RTL8812BU <- _present in Alfa AWUS036ACU / Comfast CF-913AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8814AU <- _present in Alfa AWUS1900 / TP-LINK Archer T9UH (2.4Ghz / 5Ghz - USB)_

@@ -9,7 +9,7 @@
 - [salu90] for Italian translations
 - [rdcdt1] for French translations
 - [dodg3rmaq] for Polish translations
-- [hamperfait] for German translations
+- [hamperfait] and [Nuseo1] for German translations
 - [UN5T48L3] for Turkish translations
 - [mamatb] for help received on development
 - [JBalanza] for French translations and help received on development
@@ -115,3 +115,4 @@
 [Altair47]: https://github.com/Altair47
 [Artemisia Prifti]: https://github.com/artemisia47
 [Fr4nk Solo]: https://github.com/Fr4nk-Solo
+[Nuseo1]: https://github.com/Nuseo1

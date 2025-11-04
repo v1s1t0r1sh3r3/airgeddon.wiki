@@ -30,7 +30,7 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 
 **WPA3 attacks menu** (_powered by [WPA3 Dragon Drain plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) and [WPA3 online dictionary attack plugin](https://github.com/OscarAkaElvis/airgeddon-plugins)_)
 
-[![Screenshot15]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/mana/imgs/wiki/airgeddon_scrs15.png)
+[![Screenshot15]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs15.png)
 
 **WPS attacks menu**
 
@@ -75,4 +75,4 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 [Screenshot12]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs12.png "Evil Twin captive portal attack (Hostapd + DHCP + DoS + Dnsmasq + Lighttpd)"
 [Screenshot13]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs13.png "View of the captive portal from an Android client"
 [Screenshot14]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs14.png "WEP attacks menu"
-[Screenshot15]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/airgeddon_scrs15.png "WPA3 attacks menu"
+[Screenshot15]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/airgeddon_scrs15.png "WPA3 attacks menu"

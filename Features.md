@@ -21,6 +21,7 @@
   - Captive portal with "DNS blackhole" to capture wifi passwords (Hostapd + DHCP + DoS + Dnsspoff + Lighttpd)
   - Optional MAC spoofing for all Evil Twin attacks
   - Optional advanced captive portal including vendor logos
+  - Audio notifications triggered by key events, aiding monitoring during unattended Evil Twin attacks
   - Controls to check if the clients are active on the fake network or if they accessed the captive portal
   - ESSID stripping using invisible char to bypass Apple SSID grouping in Evil Twin attacks
   - Enhanced captive portal behavior to prevent "suspicious network" warnings on Samsung devices

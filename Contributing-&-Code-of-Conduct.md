@@ -8,9 +8,10 @@ You can contribute to airgeddon by
 - Adding pins and improving the database for WPS
 - Testing and sending feedback
 - Developing plugins
-- Donating or sponsoring
+- Donating
 - Buying merchandising
 - Discord Server Boosting
+- Sponsoring (this will give you access to exclusive content like easter-eggs, early updates and private plugins)
 - Just adding a star to our Github project
 
 Read the [Contributing File] for more details on the process of project collaborating and on our [Code of Conduct]. If you are interested on plugins development, read the Wiki [Plugins Development] section.

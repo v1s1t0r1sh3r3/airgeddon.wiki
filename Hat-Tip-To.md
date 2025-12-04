@@ -10,7 +10,7 @@
 - [rdcdt1] for French translations
 - [dodg3rmaq] for Polish translations
 - [hamperfait] for German translations
-- [Nuseo1] for German translations and help in WPA3 researching
+- [Nuseo1] for German translations and help researching WPA3 DoS attacks
 - [UN5T48L3] for Turkish translations
 - [mamatb] for help received on development
 - [JBalanza] for French translations and help received on development

@@ -9,7 +9,8 @@
 - [salu90] for Italian translations
 - [rdcdt1] for French translations
 - [dodg3rmaq] for Polish translations
-- [hamperfait] and [Nuseo1] for German translations
+- [hamperfait] for German translations
+- [Nuseo1] for German translations and help in WPA3 researching
 - [UN5T48L3] for Turkish translations
 - [mamatb] for help received on development
 - [JBalanza] for French translations and help received on development

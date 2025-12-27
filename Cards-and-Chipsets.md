@@ -67,6 +67,6 @@ __Ordered alphabetically, chipsets with known problems or non-VIF capable chipse
  - Realtek RTL8812BU <- _present in Alfa AWUS036ACU / Comfast CF-913AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8814AU <- _present in Alfa AWUS1900 / TP-LINK Archer T9UH (2.4Ghz / 5Ghz - USB)_
 
-These chipsets/cards are not supporting [VIF] capability. Some of them are also causing problems when working with `airmon-ng`. As a consequence there are problems when working with `airgeddon` too. There are some reasons: hardware limitation ([VIF] capability), `airmon-ng` compatibility and available drivers. There are some existing closed issues discussing different problems while using them. We recommend to don't use these cards. Avoid blacklisted chipsets!
+These chipsets/adapters are not supporting [VIF] capability. Some of them are also causing problems when working with `airmon-ng`. As a consequence there are problems when working with `airgeddon` too. There are some reasons: hardware limitation ([VIF] capability), `airmon-ng` compatibility and available drivers. There are some existing closed issues discussing different problems while using them. We recommend to don't use these adapters. Avoid blacklisted chipsets!
 
 [VIF]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif

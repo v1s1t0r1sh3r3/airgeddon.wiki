@@ -24,7 +24,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [OscarAkaElvis]
  - _Link_: [Multiple plugins](https://github.com/OscarAkaElvis/airgeddon-plugins)
- - _Staff comments_: A plugin to attack WPA3 networks, a plugin to accept all chars as part of the password for Evil Twin Captive Portal attack, and a plugin to fix some problematic Realtek chipsets like RTL8812AU and others.
+ - _Staff comments_: A plugin to attack WPA3 networks, another to cause DoS on WPA3 networks, a plugin to accept all chars as part of the password for Evil Twin Captive Portal attack, and a plugin to fix some problematic Realtek chipsets like RTL8812AU and others.
  - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 <img src="https://avatars.githubusercontent.com/u/46419195?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>

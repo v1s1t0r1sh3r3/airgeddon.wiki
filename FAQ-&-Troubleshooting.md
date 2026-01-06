@@ -187,3 +187,11 @@ As a temporary workaround, until the fix is released, for non-Mediatek chipsets,
 If you’re having trouble finding a kernel version 6.1, some precompiled kernels have been uploaded to this repository for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the `useful_kernels`folder: https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages
 
 You can install the kernel from the downloaded .deb file using the command `dpkg -i <kernel_file.deb>`. After installation, you will need to reboot your system and select the newly installed kernel from your Linux boot menu (typically in the GRUB menu). This way, you’ll be able to enjoy the full potential of your VIF capable adapters (except Mediatek) while the issue is being fixed (hopefully soon).
+
+#### Mediatek monitor mode regression affecting injection and scanning
+
+A regression affecting Mediatek wireless drivers has been introduced in recent Linux kernel versions, causing monitor mode to malfunction even when virtual interfaces ([VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif)) are not in use. This issue impacts normal monitor-mode operation, breaking frame injection and causing incorrect scan results, such as missing ESSIDs and an unusually low number of detected networks. The problem is documented in the official kernel bug tracker [here](https://bugzilla.kernel.org/show_bug.cgi?id=220924).
+
+This issue is different and unrelated to the previously documented Mediatek VIF regression described [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ-&-Troubleshooting#why-my-vif-capable-wireless-adapter-is-not-deauthing-correctly-only-during-evil-twin-attacks) in the airgeddon FAQ. While the earlier bug specifically affects VIF-based attacks, this regression impacts standard monitor mode functionality.
+
+The regression does not occur in Linux kernel 6.17.8, where monitor mode, injection, and scanning work correctly on Mediatek-based adapters. However, it is present in 6.17.10, and until a fix is available, the recommended workaround is to avoid using Mediatek adapters with affected kernel versions. Users should remain on kernel 6.17.8 or earlier, or wait for a future kernel release that includes the fix before upgrading.

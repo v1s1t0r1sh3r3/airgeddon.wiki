@@ -108,7 +108,7 @@ Check the [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r
 
  - Thanks to [Kaliscandinavia](https://github.com/kaliscandinavia) (Twitter X [@kaliscandinavia](https://x.com/kaliscandinavia)) and [codythebeast89](https://github.com/codythebeast89) (Twitter X [@codythebeast89](https://x.com/codythebeast89)) for their monthly support during a whole year.
 
- - Thanks to [Furrycoder](https://github.com/Furrycoder), [Jonathon Coy](https://github.com/jonathoncoyin1984) and [Matthew Ebert](https://github.com/matthew-ebert) for their monthly support.
+ - Thanks to [Furrycoder](https://github.com/Furrycoder), [Jonathon Coy](https://github.com/jonathoncoyin1984), [Matthew Ebert](https://github.com/matthew-ebert) and [weedhed4lf](https://github.com/weedhed4lf) for their monthly support.
 
 To be here, you must collaborate [sponsoring the project](https://github.com/sponsors/v1s1t0r1sh3r3).
 

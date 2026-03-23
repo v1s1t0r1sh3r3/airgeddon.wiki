@@ -196,6 +196,6 @@ This issue is different and unrelated to the previously documented Mediatek VIF 
 
 The regression did not occur in Linux kernel 6.17.8, where monitor mode, injection, and scanning worked correctly on Mediatek-based adapters, but it was present in 6.17.10.
 
-**This issue has now been resolved**, and it has been confirmed that monitor mode, injection, and scanning are working correctly again in Linux kernel **6.18.5**. However, it is currently unknown in which exact kernel version the fix was introduced.
+**This issue has now been resolved**, and it has been confirmed that monitor mode, injection, and scanning are working correctly again in Linux kernel **6.18.5** or higher. However, it is currently unknown in which exact kernel version the fix was introduced.
 
 Users affected by this problem are advised to use kernel 6.18.5 or newer, or remain on 6.17.8 or earlier if upgrading is not possible, until more precise information about the fix introduction becomes available.

@@ -180,13 +180,20 @@ For non-Mediatek chipsets (such as Ralink or Atheros), this is a kernel-related 
 
 This problem has been documented in the kernel.org bug tracker [here](https://bugzilla.kernel.org/show_bug.cgi?id=218763) and reported multiple times. Kernel version 6.1 works correctly, and the malfunction only starts from 6.2 onward for these chipsets. The good news is that a fix for this bug has already been identified and is expected to be merged into Linux kernel 6.19, although it was backported to 6.12.66 or 6.18.6 kernel versions depending on the distribution. Once that fix is available, VIF-based deauthentication attacks should work again for all affected chipsets except Mediatek.
 
-Mediatek chipsets are a special case. Although they are also VIF-capable, they are affected by this issue even in kernel versions earlier than 6.2 (the exact kernel version where the problem starts is currently unknown). Additionally, the upcoming kernel fix does NOT solve the problem for Mediatek chipsets, meaning that even after the fix is released, Mediatek-based adapters will continue to have broken deauthentication when using VIF.
+Mediatek chipsets were historically a special case. Although they are also VIF-capable, they were affected by this issue even in kernel versions earlier than 6.2, and the official upstream fixes do NOT solve the problem for Mediatek-based devices.
 
-As a temporary workaround, until the fix is released, for non-Mediatek chipsets, the recommended solution is to use kernel 6.1, which works correctly. For Mediatek chipsets, there is currently no kernel version that fully restores VIF-based deauthentication functionality, so we'll have to wait.
+However, this situation has now changed. A custom patched kernel has been built that fixes the VIF deauthentication issue for Mediatek chipsets as well. With this kernel, Mediatek adapters can properly perform deauthentication attacks while using VIF interfaces during evil twin attacks.
 
-If you’re having trouble finding a kernel version 6.1, some precompiled kernels have been uploaded to this repository for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the `useful_kernels`folder: https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages
+As a workaround:
 
-You can install the kernel from the downloaded .deb file using the command `dpkg -i <kernel_file.deb>`. After installation, you will need to reboot your system and select the newly installed kernel from your Linux boot menu (typically in the GRUB menu). This way, you’ll be able to enjoy the full potential of your VIF capable adapters (except Mediatek) while the issue is being fixed (hopefully soon).
+- For non-Mediatek chipsets, you can use kernel 6.1 or any kernel version where the fix has been properly backported by your distribution (6.19 or 6.12.66 or 6.18.6)
+- For Mediatek chipsets, you should use the custom patched kernel, which restores full VIF functionality
+
+If you’re having trouble finding a suitable kernel, some precompiled kernels (including the custom Mediatek-fixed one) have been uploaded to the repository [airgeddon_deb_packages](https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages) for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the `useful_kernels` folder:
+
+[https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages](https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages)
+
+You can install the kernel from the downloaded .deb file using the command `dpkg -i <kernel_file.deb>`. After installation, you will need to reboot your system and select the newly installed kernel from your Linux boot menu (typically in the GRUB menu). This way, you’ll be able to enjoy the full potential of your VIF-capable adapters, including Mediatek, while using the patched kernel.
 
 #### Mediatek monitor mode regression affecting injection and scanning
 

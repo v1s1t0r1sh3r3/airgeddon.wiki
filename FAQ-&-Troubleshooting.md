@@ -182,12 +182,12 @@ This problem has been documented in the kernel.org bug tracker [here](https://bu
 
 Mediatek chipsets were historically a special case. Although they are also VIF-capable, they were affected by this issue even in kernel versions earlier than 6.2, and the official upstream fixes do NOT solve the problem for Mediatek-based devices.
 
-However, this situation has now changed. A custom patched kernel has been built that fixes the VIF deauthentication issue for Mediatek chipsets as well. With this kernel, Mediatek adapters can properly perform deauthentication attacks while using VIF interfaces during evil twin attacks.
+However, this situation has now changed. A custom patched kernel (v7.0.0) has been built that fixes the VIF deauthentication issue for Mediatek chipsets as well. With this kernel, Mediatek adapters can properly perform deauthentication attacks while using VIF interfaces during evil twin attacks.
 
 As a workaround:
 
 - For non-Mediatek chipsets, you can use kernel 6.1 or any kernel version where the fix has been properly backported by your distribution (6.19 or 6.12.66 or 6.18.6)
-- For Mediatek chipsets, you should use the custom patched kernel, which restores full VIF functionality
+- For Mediatek chipsets, you should use the custom 7.0.0 patched kernel, which restores full VIF functionality
 
 If you’re having trouble finding a suitable kernel, some precompiled kernels (including the custom Mediatek-fixed one) have been uploaded to the repository [airgeddon_deb_packages](https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages) for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the `useful_kernels` folder:
 

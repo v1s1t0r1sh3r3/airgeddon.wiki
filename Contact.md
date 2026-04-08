@@ -35,6 +35,8 @@ ___
 > Please be cautious and always verify sources before downloading or interacting with any external content.
 >
 > When in doubt, rely only on the official channels listed above.
+>
+> The airgeddon team is not responsible for any damage, loss, or consequences resulting from the use of unofficial or fraudulent sites, services, or accounts.
 
 ## Other
 

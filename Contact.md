@@ -22,6 +22,20 @@
 
 - Sending an email to [v1s1t0r.1s.h3r3&#64;gmail.com]
 
+___
+
+## Security Disclaimer
+
+> ⚠️ **Security Notice**
+>
+> Any website, domain, or social media account not explicitly listed in this section should be considered **unofficial and potentially malicious**.
+>
+> The project name **airgeddon** is always written in lowercase — this is a distinctive trait and can help identify impersonations.
+>
+> Please be cautious and always verify sources before downloading or interacting with any external content.
+>
+> When in doubt, rely only on the official channels listed above.
+
 ## Other
 
 🐞 Did you find any bugs? Is something not working as it is supposed to?

@@ -30,7 +30,7 @@ ___
 >
 > Any website, domain, or social media account not explicitly listed in this section should be considered **unofficial and potentially malicious**.
 >
-> The project name **airgeddon** is always written in lowercase — this is a distinctive trait and can help identify impersonations.
+> The project name **airgeddon** is always written in lowercase - this is a distinctive trait and can help identify impersonations.
 >
 > Please be cautious and always verify sources before downloading or interacting with any external content.
 >

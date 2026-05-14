@@ -12,7 +12,8 @@
 - WPA3
   - Downgrade attack over WPA2/WPA3 Transitional networks (Mixed mode)
   - WPA3 online dictionary attack ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based) 
-  - WPA3 Dragon Drain DoS  ([plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) based) 
+  - WPA3 Dragon Drain DoS  ([plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) based)
+  - WPA3 Cookie Guzzler DoS ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based)
 - Evil Twin attacks (Rogue AP) - WPA/WPA2/WPA3
   - Only Rogue/Fake AP mode to sniff using external sniffer (Hostapd + DHCP + DoS)
   - Simple integrated sniffing (Hostapd + DHCP + DoS + Ettercap)

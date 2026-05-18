@@ -79,8 +79,7 @@ ____
  - _Author/s_: [Nuseo1]
  - _Link_: [Multiple plugins](https://github.com/Nuseo1/airgeddon_plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom control on captive portal attack, different WPA3 DoS attacks, etc)
- - _Update status_: ⚠️ They are still adapting the source code to the right way to make a plugin. Hopefully it will be done soon. The plugins may work, but until they are adapted, they could have unintended behavior.
-. Therefore, their use is not recommended until the author updates them.
+ - _Update status_: ⚠️ They are still adapting the source code to the right way to make a plugin. Hopefully it will be done soon. The plugins may work, but until they are adapted, they could have unintended behavior. Therefore, their use is not recommended until the author updates them.
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3
 [OscarAkaElvis]: https://github.com/OscarAkaElvis

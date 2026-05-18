@@ -42,7 +42,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [QianSong1]
  - _Link_: [Multiple plugins](https://github.com/QianSong1/airgeddon-plugins)
- - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver, multiple interface on evil-twin attack, etc)
+ - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver using a self-signed certificate, multiple interface on evil-twin attack, etc)
 - _Update status_: ⚠️ There are different branches for different airgeddon versions. Some plugins have already been updated to work with the latest release, but others may still be outdated. Use them with caution, as they could affect certain functionalities until fully updated.
 ____
 <img src="https://avatars.githubusercontent.com/u/182374732?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
@@ -57,7 +57,7 @@ ____
 <img src="https://avatars2.githubusercontent.com/u/17899365?s=400&u=5ac100b245b38d50f84efccef2a972722e1da04a&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
  - _Plugin name_: **HTTPS captive portal**
- - _Description_: A plugin to modify the captive portal configuration to serve it over HTTPS using a valid and trusted certificate
+ - _Description_: A plugin to modify the captive portal configuration to serve it over HTTPS using a valid and trusted certificate (no warnings shown)
  - _Author/s_: [v1s1t0r]
  - _Link_: [HTTPS Captive Portal Plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal) (developed by `airgeddon` staff, it's a paid plugin that requires special access to the repository)
  - _Staff comments_: This plugin is copyrighted, is not open source. To access the repository, it's needed to be subscribed to the airgeddon's $10/month sponsorship plan or higher. More info at [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r3)
@@ -71,6 +71,16 @@ ____
  - _Link_: [Multiple plugins](https://github.com/KeyofBlueS/airgeddon-plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc)
  - _Update status_: ❌ They have not been updated for several versions. These plugins were designed for version 10.x, but using them with version 11.x of airgeddon may disrupt certain functionalities. Therefore, their use is not recommended until the author updates them.
+____
+<img src="https://avatars.githubusercontent.com/u/239319189?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
+
+ - _Plugin name_: **Multiple plugins**
+ - _Description_: Different plugins for multiple purposes
+ - _Author/s_: [Nuseo1]
+ - _Link_: [Multiple plugins](https://github.com/Nuseo1/airgeddon_plugins)
+ - _Staff comments_: Useful plugins to perform different actions (custom control on captive portal attack, different WPA3 DoS attacks, etc)
+ - _Update status_: ⚠️ They are still adapting the source code to the right way to make a plugin. Hopefully it will be done soon. The plugins may work, but until they are adapted, they could have unintended behavior.
+. Therefore, their use is not recommended until the author updates them.
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3
 [OscarAkaElvis]: https://github.com/OscarAkaElvis
@@ -78,6 +88,7 @@ ____
 [xpz3]: https://github.com/xpz3
 [QianSong1]: https://github.com/QianSong1
 [Janek79ax]: https://github.com/Janek79ax
+[Nuseo1]: https://github.com/Nuseo1
 [Discord]: https://discord.gg/sQ9dgt9
 [IRC]: https://web.libera.chat/
 [@OscarAkaElvis]: https://twitter.com/OscarAkaElvis

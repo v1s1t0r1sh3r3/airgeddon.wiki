@@ -60,7 +60,7 @@ ____
  - _Description_: A plugin to modify the captive portal configuration to serve it over HTTPS using a valid and trusted certificate (no warnings shown)
  - _Author/s_: [v1s1t0r]
  - _Link_: [HTTPS Captive Portal Plugin](https://github.com/v1s1t0r1sh3r3/https-captive-portal) (developed by `airgeddon` staff, it's a paid plugin that requires special access to the repository)
- - _Staff comments_: This plugin is copyrighted, is not open source. To access the repository, it's needed to be subscribed to the airgeddon's $10/month sponsorship plan or higher. More info at [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r3)
+ - _Staff comments_: This plugin is copyrighted, is not open source. To access the repository, it's needed to be subscribed to the airgeddon's $10/month sponsorship plan or higher. More info at [airgeddon sponsorship plans](https://github.com/sponsors/v1s1t0r1sh3r3).
  - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 <img src="https://avatars0.githubusercontent.com/u/45725677?s=460&u=58e6515ddd2e224da7d5614ff2f3db2dd316214f&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>

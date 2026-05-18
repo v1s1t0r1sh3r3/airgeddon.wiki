@@ -33,7 +33,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [xpz3]
  - _Link_: [Multiple plugins](https://github.com/xpz3/airgeddonplugins)
- - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, custom portals plugin, etc)
+ - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, custom portals plugin, etc.)
 - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 <img src="https://avatars.githubusercontent.com/u/101644710?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
@@ -42,7 +42,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [QianSong1]
  - _Link_: [Multiple plugins](https://github.com/QianSong1/airgeddon-plugins)
- - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver using a self-signed certificate, multiple interface on evil-twin attack, etc)
+ - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver using a self-signed certificate, multiple interface on evil-twin attack, etc.)
 - _Update status_: ⚠️ There are different branches for different airgeddon versions. Some plugins have already been updated to work with the latest release, but others may still be outdated. Use them with caution, as they could affect certain functionalities until fully updated.
 ____
 <img src="https://avatars.githubusercontent.com/u/182374732?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
@@ -69,7 +69,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [KeyofBlueS]
  - _Link_: [Multiple plugins](https://github.com/KeyofBlueS/airgeddon-plugins)
- - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc)
+ - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc.)
  - _Update status_: ❌ They have not been updated for several versions. These plugins were designed for version 10.x, but using them with version 11.x of airgeddon may disrupt certain functionalities. Therefore, their use is not recommended until the author updates them.
 ____
 <img src="https://avatars.githubusercontent.com/u/239319189?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
@@ -78,7 +78,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [Nuseo1]
  - _Link_: [Multiple plugins](https://github.com/Nuseo1/airgeddon_plugins)
- - _Staff comments_: Useful plugins to perform different actions (custom control on captive portal attack, different WPA3 DoS attacks, etc)
+ - _Staff comments_: Useful plugins to perform different actions (custom control on captive portal attack, different WPA3 DoS attacks, etc.)
  - _Update status_: ⚠️ They are still adapting the source code to the right way to make a plugin. Hopefully it will be done soon. The plugins may work, but until they are adapted, they could have unintended behavior. Therefore, their use is not recommended until the author updates them.
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3

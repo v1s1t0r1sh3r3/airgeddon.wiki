@@ -22,7 +22,7 @@
 - [AkumaBiNoTori] for Arabic translations
 - [cjb900] for his hard work helping the community on issues/Discord/wiki and his infinite patience
 - [BoBeR182] and [Narrat] for helping on maintenance of airgeddon's Arch AUR package and other AUR dependencies packages
-- [masi] for help received on development, testing and being a friend of an alien
+- [masi] for help received on development, testing, creating the official website and being a friend of an alien
 - [Zcb] for Chinese translations
 - [Necrokefalos], [Altair47] and [Artemisia Prifti] for Greek translations
 - [OscarAkaElvis] for allowing me to own his body when I visit the earth

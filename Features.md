@@ -11,6 +11,7 @@
   - Decloak using dictionary-based method
 - WPA3
   - Downgrade attack over WPA2/WPA3 Transitional networks (Mixed mode)
+  - MFP status analysis (disabled, capable or required)
   - WPA3 online dictionary attack ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based) 
   - WPA3 Dragon Drain DoS  ([plugin](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) based)
   - WPA3 Cookie Guzzler DoS ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based)

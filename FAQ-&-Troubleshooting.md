@@ -52,7 +52,7 @@ First of all, you must be sure about that. Sometimes it is hard to detect that i
 
 If the target network uses pure WPA3 encryption (SAE), deauth/dissasociate attacks will not work. Pure WPA3 includes 802.11w (Protected Management Frames - PMF, also called Management Frame Protection - MFP) by default. You can also find 802.11w protections on WPA/WPA2, but this kind of protection is uncommon and usually only on corporate environment (devices supporting this are usually expensive).
 
-If the target network is a transitional WPA3/WPA2 (mixed mode) network, deauthentication attacks will affect WPA2 clients as usual and may also affect some WPA3 clients if they are not using MFP, as explained in the paragraph above. Nevertheless, there could be legacy WPA3 clients that are not compatible with MFP and could therefore be affected.
+If the target network is a transitional WPA3/WPA2 (mixed mode) network, deauthentication attacks will affect WPA2 clients as usual and may also affect some WPA3 clients if they are not using MFP, as explained in the paragraph above. Nevertheless, there could be legacy WPA3 clients that are not compatible with MFP and could therefore be affected. Extended info about MFP can be found [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ-&-Troubleshooting#what-is-mfp).
 
 Regarding WPA/WPA2, not all attacks work against every APs and its clients. Sometimes, clients are taken down only partially, while others remain unaffected even on the same Access Point. It depends on many factors and variables: Chipset used to perform the attack, type of client (Android, computer, Apple device, etc), Access Point, distance and signal to the target, etc. The signal strength is of greater significance, which must be powerful enough. If you think it is not working, you should try a different DoS attack: mdk4, aireplay, or even mdk3 which can be set instead of mdk4 modifying the configuration options. More info about the available options can be found [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options).
 
@@ -214,10 +214,10 @@ MFP (Management Frame Protection), also known as PMF (Protected Management Frame
 MFP can operate in three different modes:
 
 - **Disabled**: Management frame protection is not used. Traditional deauthentication and disassociation attacks can generally be performed successfully against connected clients.
-- **Capable**: The access point supports MFP, but its use is optional. Compatible clients can negotiate and use protected management frames, while legacy or incompatible clients may still connect without protection. This configuration is commonly found in **WPA2/WPA3 Transitional** networks, where some devices may remain vulnerable to traditional DoS attacks.
+- **Capable**: The access point supports MFP, but its use is optional. Compatible clients can negotiate and use protected management frames, while legacy or incompatible clients may still connect without protection. This configuration is commonly found in WPA2/WPA3 Transitional networks (mixed mode), where some devices may remain vulnerable to traditional DoS attacks.
 - **Required**: Management frame protection is mandatory. Only clients that support MFP can connect to the network, and protected management frames are enforced. Traditional deauthentication and disassociation attacks will not work against these protected clients.
 
-MFP is enabled by default in WPA3 networks. In pure WPA3 deployments, the MFPF state is always **Required**, meaning that all connected clients must support protected management frames. Because of this requirement, classic Wi-Fi DoS techniques based on forged deauthentication or disassociation frames are ineffective against WPA3-protected clients.
+MFP is enabled by default in WPA3 networks. In pure WPA3 deployments, the MFP state is always **Required**, meaning that all connected clients must support protected management frames. Because of this requirement, classic Wi-Fi DoS techniques based on forged deauthentication or disassociation frames are ineffective against WPA3-protected clients.
 
 When a network is configured as **Capable**, protection depends on the capabilities of each connected device. Clients supporting MFP will be protected, while older or incompatible devices may still be susceptible to traditional deauthentication-based DoS attacks.
 

@@ -206,3 +206,19 @@ The regression did not occur in Linux kernel 6.17.8, where monitor mode, injecti
 **This issue has now been resolved**, and it has been confirmed that monitor mode, injection, and scanning are working correctly again in Linux kernel **6.18.5** or higher. However, it is currently unknown in which exact kernel version the fix was introduced.
 
 Users affected by this problem are advised to use kernel 6.18.5 or newer, or remain on 6.17.8 or earlier if upgrading is not possible, until more precise information about the fix introduction becomes available.
+
+#### What is MFP?
+
+MFP (Management Frame Protection), also known as PMF (Protected Management Frames), is a security feature defined in the IEEE 802.11w amendment. Its purpose is to protect certain Wi-Fi management frames from being forged, modified, or spoofed by attackers.
+
+MFP can operate in three different modes:
+
+- **Disabled**: Management frame protection is not used. Traditional deauthentication and disassociation attacks can generally be performed successfully against connected clients.
+- **Capable**: The access point supports MFP, but its use is optional. Compatible clients can negotiate and use protected management frames, while legacy or incompatible clients may still connect without protection. This configuration is commonly found in **WPA2/WPA3 Transitional** networks, where some devices may remain vulnerable to traditional DoS attacks.
+- **Required**: Management frame protection is mandatory. Only clients that support MFP can connect to the network, and protected management frames are enforced. Traditional deauthentication and disassociation attacks will not work against these protected clients.
+
+MFP is enabled by default in WPA3 networks. In pure WPA3 deployments, the MFPF state is always **Required**, meaning that all connected clients must support protected management frames. Because of this requirement, classic Wi-Fi DoS techniques based on forged deauthentication or disassociation frames are ineffective against WPA3-protected clients.
+
+When a network is configured as **Capable**, protection depends on the capabilities of each connected device. Clients supporting MFP will be protected, while older or incompatible devices may still be susceptible to traditional deauthentication-based DoS attacks.
+
+Although traditional deauthentication attacks do not work against pure WPA3 networks with MFP required, some specialized techniques and plugins have been developed to perform Denial of Service attacks against WPA3 environments. You can find some airgeddon-compatible plugins [here](https://github.com/OscarAkaElvis/airgeddon-plugins), [here](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) or [here](https://github.com/Nuseo1/airgeddon_plugins).

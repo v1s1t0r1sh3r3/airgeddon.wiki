@@ -4,7 +4,7 @@
 - [USUARIONUEVO] for helping to improve the script, suggestions about new features and for the support received adding it to [Wifislax]
 - El padrino and [cLn] for Catalan translations
 - [Luan] for Portuguese translations
-- xS13rra and [MiAl] for Russian translations
+- xS13rra, [MiAl] and [nord-husky] for Russian translations
 - [xtonousou] for Greek translations, beta testing, suggestions, the help received fixing code warnings and other stuff
 - [salu90] for Italian translations
 - [rdcdt1] for French translations
@@ -117,3 +117,4 @@
 [Artemisia Prifti]: https://github.com/artemisia47
 [Fr4nk Solo]: https://github.com/Fr4nk-Solo
 [Nuseo1]: https://github.com/Nuseo1
+[nord-husky]: https://github.com/nord-husky

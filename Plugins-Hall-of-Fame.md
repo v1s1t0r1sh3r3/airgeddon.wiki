@@ -70,7 +70,7 @@ ____
  - _Author/s_: [KeyofBlueS]
  - _Link_: [Multiple plugins](https://github.com/KeyofBlueS/airgeddon-plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc.)
- - _Update status_: ❌ They have not been updated for several versions. These plugins were designed for version 10.x, but using them with version 11.x of airgeddon may disrupt certain functionalities. Therefore, their use is not recommended until the author updates them.
+ - _Update status_: ❌ They have not been updated for several versions. These plugins were designed for version 10.x, but using them with version 12.x of airgeddon may disrupt certain functionalities. Therefore, their use is not recommended until the author updates them.
 ____
 <img src="https://avatars.githubusercontent.com/u/239319189?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 

@@ -1,7 +1,7 @@
 `airgeddon` is an alive project growing day by day. This is the list of features so far:
 <!-- Each sub list needs 2 additional preceding spaces -->
 - Interface mode switcher (Monitor-Managed) keeping selection even on interface name changing
-- DoS over wireless networks using different methods (mdk3, mdk4, aireplay-ng). "DoS Pursuit mode" available to avoid AP channel hopping (available also on DoS performed on Evil Twin attacks)
+- DoS over wireless networks using different methods (mdk3, mdk4, aireplay-ng). "DoS Pursuit mode" available to follow AP channel hopping, including band changes (available also on DoS performed on Evil Twin attacks)
 - Full support for 2.4Ghz and 5Ghz bands and partial support for 6Ghz band
 - Assisted WPA/WPA2 personal networks Handshake file and PMKID capturing
 - Cleaning and optimizing Handshake captured files

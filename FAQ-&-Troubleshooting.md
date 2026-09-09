@@ -209,7 +209,7 @@ Users affected by this problem are advised to use kernel 6.18.5 or newer, or rem
 
 #### What is MFP?
 
-MFP (Management Frame Protection), also known as PMF (Protected Management Frames), is a security feature defined in the IEEE 802.11w amendment. Its purpose is to protect certain Wi-Fi management frames from being forged, modified, or spoofed by attackers.
+MFP (Management Frame Protection), also known as PMF (Protected Management Frames), is a security feature defined in the IEEE 802.11w amendment. Its purpose is to protect certain Wi-Fi management frames from being forged, modified, or spoofed by attackers. It is most commonly associated with WPA3 networks. Although 802.11w can also be used with WPA2, it is less commonly enabled there and has traditionally been found mainly in enterprise environments.
 
 MFP can operate in three different modes:
 

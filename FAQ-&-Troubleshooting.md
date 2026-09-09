@@ -50,7 +50,7 @@ ____
 
 First of all, you must be sure about that. Sometimes it is hard to detect that it's not working. The best option is to test DoS on your own network before performing the real assessment. Anyway, Denial Of Service is tricky, it is not an exact science.
 
-If the target network uses pure WPA3 encryption (SAE), deauth/dissasociate attacks will not work. Pure WPA3 includes 802.11w (Protected Management Frames - PMF, also called Management Frame Protection - MFP) by default. You can also find 802.11w protections on WPA/WPA2, but this kind of protection is uncommon and usually only on corporate environment (devices supporting this are usually expensive).
+If the target network uses WPA3-Personal exclusively (SAE), deauthentication and disassociation attacks will not work because WPA3 requires 802.11w protection (Protected Management Frames - PMF, also called Management Frame Protection - MFP). Although 802.11w protection can also be used with WPA2, it is less commonly enabled there and has traditionally been found mainly in enterprise environments, as compatible equipment has historically been more expensive.
 
 If the target network is a transitional WPA3/WPA2 (mixed mode) network, deauthentication attacks will affect WPA2 clients as usual and may also affect some WPA3 clients if they are not using MFP, as explained in the paragraph above. Nevertheless, there could be legacy WPA3 clients that are not compatible with MFP and could therefore be affected. Extended info about MFP can be found [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ-&-Troubleshooting#what-is-mfp).
 

@@ -35,6 +35,7 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
 
  - Atheros AR9170 <- _present in TP-Link TL-WN822N v1 (2.4Ghz - USB)_
  - Intel AX201 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4D2pX4F)
+ - MediaTek MT7922 <- present in internal Wi-Fi modules (2.4Ghz / 5Ghz / 6Ghz - USB) - 
  - Realtek RTL8187 <- _present in Alfa AWUS036H / Alfa AWUS036EW (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3o7cWFV)
  - Realtek RTL8188FU/FV/FTV <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4X0EiWR)
  - Realtek RTL8188GU <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3Yyz9Jt)

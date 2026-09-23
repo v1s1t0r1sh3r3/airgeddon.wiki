@@ -5,7 +5,7 @@
  wpaclean     | aircrack-ng              | &#8901; | ettercap      | ettercap \| ettercap-text-only \| ettercap-graphical 
  crunch       | crunch                   | &#8901; | etterlog      | ettercap \| ettercap-text-only \| ettercap-graphical 
  aireplay-ng  | aircrack-ng              | &#8901; | tshark        | tshark \| wireshark-cli                              
- mdk3/mdk4    | mdk3/mdk4                | &#8901; | dhcpd         | isc-dhcp-server \| dhcp-server \| dhcp               
+ mdk3/mdk4    | mdk3/mdk4                | &#8901; | kea-dhcp4     | kea-dhcp4-server \| kea                              
  hashcat      | hashcat                  | &#8901; | dnsmasq       | dnsmasq                                              
  hostapd      | hostapd                  | &#8901; | wash/reaver   | reaver                                               
  lighttpd     | lighttpd                 | &#8901; | tcpdump       | tcpdump                                              

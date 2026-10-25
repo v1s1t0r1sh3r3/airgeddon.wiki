@@ -251,7 +251,7 @@ A useful way to narrow down the problem is to test on your own WPA2-Personal net
 
 #### How does the WPA3 downgrade attack work, and why doesn't it always succeed?
 
-WPA2/WPA3 Transitional networks (Mixed mode) allow clients to connect using either WPA2-PSK or WPA3-SAE, usually with the same password. This provides compatibility with older devices, but accepting WPA2 connections also creates an opportunity for a downgrade attack.
+WPA2/WPA3 Transitional networks (Mixed mode) allow clients to connect using either WPA2-PSK or WPA3-SAE with the same password. This provides compatibility with older devices, but accepting WPA2 connections also creates an opportunity for a downgrade attack.
 
 The goal is to make a legitimate client attempt a WPA2 connection instead of WPA3, then capture authentication data that can be used for offline password cracking. In `airgeddon`, this works as follows:
 
@@ -263,7 +263,7 @@ The goal is to make a legitimate client attempt a WPA2 connection instead of WPA
 
 4. `hostapd-mana` captures the initial WPA2 handshake exchange with the client. Although authentication cannot be completed without the correct password, the first two messages of the four-way handshake are enough to attempt offline password cracking. The fake AP sends the first message, and the client generates its response using the saved network password. From this exchange, `hostapd-mana` produces a hash, which `airgeddon` offers to save. You can then use `airgeddon` to attempt offline cracking of this hash by testing password candidates.
 
-**Capturing the hash does not reveal the password automatically.** A separate cracking attempt is still required, and a strong password may remain impractical to recover. If WPA2 and WPA3 use the same password, recovering it through the WPA2 exchange also reveals the password used for WPA3.
+**Capturing the hash does not reveal the password automatically.** A separate cracking attempt is still required, and a strong password may remain impractical to recover. Since WPA2 and WPA3 share the same password in Transitional networks (Mixed mode), recovering it through the WPA2 exchange also reveals the password used for WPA3.
 
 Success is limited for several reasons:
 

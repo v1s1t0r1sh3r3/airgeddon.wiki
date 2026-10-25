@@ -241,8 +241,35 @@ If you are targeting WPA/WPA2-Personal and cannot capture a handshake, check the
 
 - **The DoS (deauthentication) attack is not working.** Deauthentication is used to encourage connected clients to disconnect and reconnect, giving you an opportunity to capture the exchange. It does not guarantee a reconnection or a successful capture. Protected Management Frames (PMF/MFP), adapter or driver limitations, and poor radio conditions can prevent it from working. For more information about troubleshooting DoS, check [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20%26%20Troubleshooting#dos-deauth-is-not-working-what-can-i-do).
 
-- **Your adapter or driver is causing problems.** Not all Wi-Fi adapters are suitable for this task, even if they support monitor mode. Reliable packet capture is necessary, and packet injection is also needed for deauthentication. An adapter may detect networks successfully while failing at one of these tasks due to chipset or driver limitations. If you are considering a better adapter, check the recommended cards/adapters and chipsets [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards%20and%20Chipsets).
+- **Your adapter or driver is causing problems.** Not all Wi-Fi adapters are suitable for this task, even if they support monitor mode. Reliable packet capture is necessary, and packet injection is also needed for deauthentication. An adapter may detect networks successfully while failing at one of these tasks due to chipset or driver limitations. If you are considering a better adapter, check the recommended chipsets/cards/adapters [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards%20and%20Chipsets).
 
 - **You are listening to the wrong AP or channel.** Several APs can share the same network name (SSID). The client must connect to the specific AP (BSSID) you are monitoring, on the channel being captured. This is why we recommend scanning and selecting the target through `airgeddon` before starting the handshake capture: `airgeddon` will automatically configure the capture for the selected AP and its channel.
 
 A useful way to narrow down the problem is to test on your own WPA2-Personal network: start the capture, then manually disconnect and reconnect one of your devices. If that works, the capture setup is functional, and the original problem is more likely related to client activity, radio conditions or ineffective deauthentication.
+
+---
+
+#### How does the WPA3 downgrade attack work, and why doesn't it always succeed?
+
+WPA2/WPA3 Transitional networks (Mixed mode) allow clients to connect using either WPA2-PSK or WPA3-SAE, usually with the same password. This provides compatibility with older devices, but accepting WPA2 connections also creates an opportunity for a downgrade attack.
+
+The goal is to make a legitimate client attempt a WPA2 connection instead of WPA3, then capture authentication data that can be used for offline password cracking. In `airgeddon`, this works as follows:
+
+1. The target must be a WPA2/WPA3 Transitional network (Mixed mode), allowing both WPA2-PSK and WPA3-SAE connections. Using `hostapd-mana`, `airgeddon` creates a fake AP with the same network name (SSID) as the target, on the same channel, but advertising only WPA2-PSK.
+
+2. A DoS attack is launched against the legitimate AP to encourage clients to disconnect and reconnect. Deauthentication and disassociation attacks can affect WPA2 clients that have not negotiated Management Frame Protection (MFP, also called PMF). WPA3 requires MFP, so correctly implemented WPA3 connections are protected against these attacks. WPA2 connections using MFP are also protected. This limitation concerns deauthentication and disassociation; the effectiveness of other DoS methods depends on the target and does not guarantee that clients will reconnect. For more information about MFP, check [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20%26%20Troubleshooting#what-is-mfp).
+
+3. A client may attempt to connect to the fake AP using WPA2. This is the key condition: the client must accept the WPA2-only AP as a valid candidate for its saved network. Some clients will do this, while others will reject it because of their configuration or downgrade protections.
+
+4. `hostapd-mana` captures the initial WPA2 handshake exchange with the client. Although authentication cannot be completed without the correct password, the first two messages of the four-way handshake are enough to attempt offline password cracking. The fake AP sends the first message, and the client generates its response using the saved network password. From this exchange, `hostapd-mana` produces a hash, which `airgeddon` offers to save. You can then use `airgeddon` to attempt offline cracking of this hash by testing password candidates.
+
+**Capturing the hash does not reveal the password automatically.** A separate cracking attempt is still required, and a strong password may remain impractical to recover. If WPA2 and WPA3 use the same password, recovering it through the WPA2 exchange also reveals the password used for WPA3.
+
+Success is limited for several reasons:
+
+- **The client may refuse the downgrade.** Support for WPA2/WPA3 Transitional networks (Mixed mode) does not mean that every client will accept a WPA2-only imitation of the network. Modern clients may remember the network's security capabilities or enforce protections that prevent this.
+- **The client may stay connected to the legitimate AP.** In particular, MFP protects against forged deauthentication and disassociation frames when negotiated. For more information about DoS limitations, check [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20%26%20Troubleshooting#dos-deauth-is-not-working-what-can-i-do).
+- **There may be no suitable clients within range.** At least one legitimate client must attempt to connect to the fake AP during the attack.
+- **Radio conditions or adapter limitations may prevent the attack from working.** The fake AP must be visible to the client, and your adapter must reliably support the modes needed by the attack. Recommended chipsets/cards/dapters can be found [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards%20and%20Chipsets).
+
+This attack does not change the legitimate AP's configuration or crack SAE directly. It relies on a client accepting WPA2 for a network that also supports WPA3. A client configured to require WPA3-SAE will not provide the WPA2 exchange needed by this method.

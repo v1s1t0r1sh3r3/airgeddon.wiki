@@ -222,3 +222,27 @@ MFP is enabled by default in WPA3 networks. In pure WPA3 deployments, the MFP st
 When a network is configured as **Capable**, protection depends on the capabilities of each connected device. Clients supporting MFP will be protected, while older or incompatible devices may still be susceptible to traditional deauthentication-based DoS attacks.
 
 Although traditional deauthentication attacks do not work against pure WPA3 networks with MFP required, some specialized techniques and plugins have been developed to perform Denial of Service attacks against WPA3 environments. You can find some airgeddon-compatible plugins [here](https://github.com/OscarAkaElvis/airgeddon-plugins), [here](https://github.com/Janek79ax/dragon-drain-wpa3-airgeddon-plugin) or [here](https://github.com/Nuseo1/airgeddon_plugins).
+
+---
+
+---
+
+#### I can't capture a handshake. What could be wrong?
+
+Capturing a handshake means intercepting the exchange that takes place when a legitimate client connects or reconnects to an Access Point (AP). Just seeing the network in a scan does not mean that a handshake is available. Your adapter must be listening on the correct channel when that exchange happens and receive enough of it to obtain a valid capture.
+
+**For offline password cracking, this method applies to WPA/WPA2-Personal (PSK).** WPA3-Personal uses SAE, which is designed to resist offline dictionary attacks: simply capturing an SAE exchange or the subsequent four-way handshake does not allow you to test password guesses offline as you would with WPA/WPA2-PSK. On WPA2/WPA3 mixed networks, this depends on the security mode actually used by the client. `airgeddon` also supports a WPA3 downgrade attack to try to make a client reconnect using WPA2 instead of WPA3, but its success is limited and depends on the target's configuration and the client's behavior.
+
+If you are targeting WPA/WPA2-Personal and cannot capture a handshake, check these possible causes:
+
+- **There are no clients connecting or reconnecting.** An AP alone cannot provide a client handshake. Even if clients are already connected, you need to capture a new connection or reconnection. If there are no legitimate clients within range attempting to connect, there will be no handshake to capture.
+
+- **The signal is too weak.** You need to receive traffic from both the AP and the client. Seeing the AP with a good signal does not guarantee that you can hear the client, which may be farther away or transmit with less power. Distance, obstacles and interference can cause incomplete captures. Try a better position within your authorized testing area.
+
+- **The DoS (deauthentication) attack is not working.** Deauthentication is used to encourage connected clients to disconnect and reconnect, giving you an opportunity to capture the exchange. It does not guarantee a reconnection or a successful capture. Protected Management Frames (PMF/MFP), adapter or driver limitations, and poor radio conditions can prevent it from working. For more information about troubleshooting DoS, check [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20%26%20Troubleshooting#dos-deauth-is-not-working-what-can-i-do).
+
+- **Your adapter or driver is causing problems.** Not all Wi-Fi adapters are suitable for this task, even if they support monitor mode. Reliable packet capture is necessary, and packet injection is also needed for deauthentication. An adapter may detect networks successfully while failing at one of these tasks due to chipset or driver limitations. If you are considering a better adapter, check the recommended cards/adapters and chipsets [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards%20and%20Chipsets).
+
+- **You are listening to the wrong AP or channel.** Several APs can share the same network name (SSID). The client must connect to the specific AP (BSSID) you are monitoring, on the channel being captured. This is why we recommend scanning and selecting the target through `airgeddon` before starting the handshake capture: `airgeddon` will automatically configure the capture for the selected AP and its channel.
+
+A useful way to narrow down the problem is to test on your own WPA2-Personal network: start the capture, then manually disconnect and reconnect one of your devices. If that works, the capture setup is functional, and the original problem is more likely related to client activity, radio conditions or ineffective deauthentication.

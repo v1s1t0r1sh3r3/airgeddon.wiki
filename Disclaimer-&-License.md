@@ -13,5 +13,7 @@ This software is provided **"as is"**, without warranty of any kind, express or 
 
 **Use this software at your own risk**.
 
+**By downloading, installing, or using `airgeddon`, you acknowledge that you have read and understood the terms above and agree to them.**
+
 [License File]: http://gplv3.fsf.org/gplv3-127x51.png
 [License]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/master/LICENSE

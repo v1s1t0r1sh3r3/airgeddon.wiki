@@ -5,7 +5,7 @@ If you want to learn how to perform professional wireless network assessments, t
 
 - Course access 🎯
 
-https://academy.securitypaths.com/?ref=C02137
+https://academy.securitypaths.com/course/certified-wifichallenge-professional-cwp/?ref=C02137
 
 ***
 

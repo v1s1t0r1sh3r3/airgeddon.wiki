@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/cwp1.png" align="right" hspace="10" vspace="6" title="CWP Certification"/>
-If you want to learn how to perform professional wireless network assessments, the main author of airgeddon recommends the CWP (Certified WifiChallenge Professional) certification created by SecurityPaths:
+If you want to learn how to perform professional wireless network assessments, the main author of airgeddon recommends the CWP (Certified WiFiChallenge Professional) certification created by SecurityPaths:
 
 ***
 

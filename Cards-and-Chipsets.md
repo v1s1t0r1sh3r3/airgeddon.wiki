@@ -40,7 +40,7 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
  - Realtek RTL8188FU/FV/FTV <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4X0EiWR)
  - Realtek RTL8188GU <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3Yyz9Jt)
  - Realtek RTL8188RU <- _present in Alfa AWUS036NHR (2.4Ghz - USB)_ - [Amazon](https://amzn.to/4acLjDY)
- - Realtek RTL8811AU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4lpPnOR)
+ - Realtek RTL8811AU/CU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3DkqNrn)
  - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c2Jvjy2j)
  - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c4NlGTaR)
  - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_ - [Aliexpress](https://s.click.aliexpress.com/e/_c3gAaVtV)

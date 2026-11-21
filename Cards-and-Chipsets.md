@@ -18,7 +18,7 @@ Users' rating | Gen | Chipset | Adapter/s using it | Band/s | Type | Link/s to B
 :heart_eyes: | Wifi5 | MediaTek MT7612U | Alfa AWUS036ACM | 2.4Ghz / 5Ghz | USB | [Amazon](https://link.amazon/B0e07cLPl) / [Aliexpress](https://s.click.aliexpress.com/e/_oBv9xhp) | Not recommended for Virtual Machines if your host is Windows, only Native Linux or Linux VM at Linux host. Recommended kernel >= 5.3 . For Rpi 2/3 run this command to get it working ```echo "options mt76_usb disable_usb_sg=1" > /etc/modprobe.d/mt76_usb.conf``` |
 :heart_eyes: | Wifi4 | Ralink RT5572 | Panda PAU07 / Panda PAU09 | 2.4Ghz / 5Ghz| USB | [Amazon](https://link.amazon/B0domv2sh) / [Aliexpress](https://s.click.aliexpress.com/e/_c3orULgZ) | |
 :smile: | Wifi4 | Atheros AR9271 | Alfa AWUS036NHA / TP-Link TL-WN722N v1 | 2.4Ghz | USB | [Amazon](https://link.amazon/B0gUx7lU0) [Aliexpress](https://s.click.aliexpress.com/e/_c3ylaxOH) | |
-:smile: | Wifi4 | Ralink RT5370 | Panda PAU04 | 2.4Ghz | USB | [Amazon](https://link.amazon/B0i4YMXvW) / [Aliexpress](https://s.click.aliexpress.com/e/_oDFoKT5) | |
+:smile: | Wifi4 | Ralink RT5370 | Panda PAU04 | 2.4Ghz | USB | [Amazon](https://link.amazon/B0i4YMXvW) / [Aliexpress](https://s.click.aliexpress.com/e/_c3tg68zP) | |
 :smile: | Wifi4 | Ralink RT5372 | D-Link DWA-137 / Panda PAU06 | 2.4Ghz | USB | [Amazon](https://amzn.to/3HYJBF0) | |
 :relaxed: | Wifi5 | MediaTek MT7610U | Alfa AWUS036ACHM / TP-Link Archer T2UH | 2.4Ghz / 5Ghz | USB | [Amazon](https://amzn.to/44tBPic) / [Aliexpress](https://s.click.aliexpress.com/e/_o2eL9y3) | |
 :relaxed: | Wifi4 | Ralink RT3572 | Alfa AWUS052NHS / Linksys AE1000 | 2.4Ghz / 5Ghz | USB | [Amazon](https://link.amazon/B03m5L56R) / [Aliexpress](https://s.click.aliexpress.com/e/_okmEwKT) | |

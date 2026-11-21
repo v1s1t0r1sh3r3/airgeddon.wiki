@@ -21,7 +21,7 @@ Users' rating | Gen | Chipset | Adapter/s using it | Band/s | Type | Link/s to B
 :smile: | Wifi4 | Ralink RT5370 | Panda PAU04 | 2.4Ghz | USB | [Amazon](https://link.amazon/B0i4YMXvW) / [Aliexpress](https://s.click.aliexpress.com/e/_oDFoKT5) | |
 :smile: | Wifi4 | Ralink RT5372 | D-Link DWA-137 / Panda PAU06 | 2.4Ghz | USB | [Amazon](https://amzn.to/3HYJBF0) | |
 :relaxed: | Wifi5 | MediaTek MT7610U | Alfa AWUS036ACHM / TP-Link Archer T2UH | 2.4Ghz / 5Ghz | USB | [Amazon](https://amzn.to/44tBPic) / [Aliexpress](https://s.click.aliexpress.com/e/_o2eL9y3) | |
-:relaxed: | Wifi4 | Ralink RT3572 | Alfa AWUS052NHS / Linksys AE1000 | 2.4Ghz / 5Ghz | USB | [Amazon](https://amzn.to/3vRLwc6) / [Aliexpress](https://s.click.aliexpress.com/e/_okmEwKT) | |
+:relaxed: | Wifi4 | Ralink RT3572 | Alfa AWUS052NHS / Linksys AE1000 | 2.4Ghz / 5Ghz | USB | [Amazon](https://link.amazon/B03m5L56R) / [Aliexpress](https://s.click.aliexpress.com/e/_okmEwKT) | |
 :relaxed: | Wifi4 | Ralink RT3070 | TP-Link TL-WN7200ND / Alfa AWUS036NH | 2.4Ghz | USB | [Amazon](https://amzn.to/3pyO9ii) / [Aliexpress](https://s.click.aliexpress.com/e/_c3MeW9pH) | |
 :neutral_face: | Wifi4 | Ralink RT2770 | Alfa AWUS051NH | 2.4Ghz / 5Ghz | USB | [Amazon](https://amzn.to/3tBq5JA) | |
 :neutral_face: | Wifi5 | Intel L716NA02 | Intel Wireless-AC 9560 card | 2.4Ghz / 5Ghz | PCIe | [Amazon](https://amzn.to/3iBPb62) / [Aliexpress](https://s.click.aliexpress.com/e/_c4WZKtUL) | |

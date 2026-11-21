@@ -15,7 +15,7 @@ The main author of airgeddon has taken and passed the exam. After experiencing i
 
 Throughout the 100% online certification course, students will be guided step by step on how to complete each lab exercise. Additionally, a dedicated channel ⁠`#cwp` has been created on the airgeddon's Discord server (https://discord.gg/sQ9dgt9) to discuss topics related to the certification or the lab work. However, exam-related discussions are strictly prohibited. That said, the exam should pose no difficulty for anyone who has successfully completed the course challenges.
 
-🙏 **please Support airgeddon while getting certified!**
+🙏 **Please, support airgeddon while getting certified!**
 
 When purchasing the CWP course through the links above, please make sure to **accept referral cookies** by clicking **"Accept all"** on the cookie banner, or alternatively, **enter the creator code `C02137`** during checkout.
 

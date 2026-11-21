@@ -14,3 +14,9 @@ This certification is very competitively priced compared to other options and in
 The main author of airgeddon has taken and passed the exam. After experiencing its realism, practical approach, and quality first-hand, he decided to collaborate with the certification, contributing to its content by expanding and improving certain aspects. The exam is designed to reflect real-world wireless security assessments, allowing the use of automated tools and even LLM/AI assistance, just as a real attacker or a professional auditor would during an actual Wi-Fi security audit.
 
 Throughout the 100% online certification course, students will be guided step by step on how to complete each lab exercise. Additionally, a dedicated channel ⁠`#cwp` has been created on the airgeddon's Discord server (https://discord.gg/sQ9dgt9) to discuss topics related to the certification or the lab work. However, exam-related discussions are strictly prohibited. That said, the exam should pose no difficulty for anyone who has successfully completed the course challenges.
+
+🙏 **please Support airgeddon while getting certified!**
+
+When purchasing the CWP course through the links above, please make sure to **accept referral cookies** by clicking **"Accept all"** on the cookie banner, or alternatively, **enter the creator code `C02137`** during checkout.
+
+By doing so, you'll be directly supporting the development and maintenance of airgeddon, helping us keep the project **free and open source for everyone!** ❤️

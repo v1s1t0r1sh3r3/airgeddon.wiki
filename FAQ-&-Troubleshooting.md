@@ -276,7 +276,6 @@ This attack does not change the legitimate AP's configuration or crack SAE direc
 
 ---
 
-* * *
 #### Why are WPS attacks rarely successful nowadays?
 
 WPS (Wi-Fi Protected Setup) attacks are much less reliable today than they were in the past. Vulnerabilities such as Pixie Dust and Null PIN resulted from specific implementation flaws in some vendors' devices. They are not weaknesses that affect every router with WPS enabled.

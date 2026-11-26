@@ -273,3 +273,14 @@ Success is limited for several reasons:
 - **Radio conditions or adapter limitations may prevent the attack from working.** The fake AP must be visible to the client, and your adapter must reliably support the modes needed by the attack. Recommended chipsets/cards/dapters can be found [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards%20and%20Chipsets).
 
 This attack does not change the legitimate AP's configuration or crack SAE directly. It relies on a client accepting WPA2 for a network that also supports WPA3. A client configured to require WPA3-SAE will not provide the WPA2 exchange needed by this method.
+
+---
+
+* * *
+#### Why are WPS attacks rarely successful nowadays?
+
+WPS (Wi-Fi Protected Setup) attacks are much less reliable today than they were in the past. Vulnerabilities such as Pixie Dust and Null PIN resulted from specific implementation flaws in some vendors' devices. They are not weaknesses that affect every router with WPS enabled.
+
+Many routers now have WPS disabled. Others limit PIN attempts and lock WPS after several failures. Some are configured to use PBC (Push Button Configuration), which requires someone to physically press a button on the router before a WPS connection can be established.
+
+For these reasons, finding a router with WPS enabled does not mean a WPS attack will work. The chances of success depend on the router's implementation and configuration, and are generally low on modern devices.

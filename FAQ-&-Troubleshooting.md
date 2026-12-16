@@ -176,24 +176,36 @@ ____
 
 This issue affects VIF-capable wireless adapters, but it is important to clarify that MediaTek chipsets must be considered separately from the rest. See what is VIF [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif).
 
-For non-MediaTek chipsets (such as Ralink or Atheros), this is a kernel-related bug that appears starting from kernel version 6.2 and later. These chipsets are highly capable for VIF functionality and are featured in adapters like the Alfa AWUS036NHA, AWUS052NHS or AWUS036NH. Under normal conditions, these adapters can perform deauthentication attacks successfully, but when the VIF feature is used (commonly required during evil twin attacks), the deauthentication process fails.
+**Non-MediaTek chipsets**
 
-This problem has been documented in the kernel.org bug tracker [here](https://bugzilla.kernel.org/show_bug.cgi?id=218763) and reported multiple times. Kernel version 6.1 works correctly, and the malfunction only starts from 6.2 onward for these chipsets. The good news is that a fix for this bug has already been identified and is expected to be merged into Linux kernel 6.19, although it was backported to 6.12.66 or 6.18.6 kernel versions depending on the distribution. Once that fix is available, VIF-based deauthentication attacks should work again for all affected chipsets except MediaTek.
+For non-MediaTek chipsets (such as Ralink or Atheros), this was a kernel-related bug introduced in kernel version 6.2. These chipsets are highly capable for VIF functionality and are featured in adapters like the Alfa AWUS036NHA, AWUS052NHS or AWUS036NH.
 
-MediaTek chipsets were historically a special case. Although they are also VIF-capable, they were affected by this issue even in kernel versions earlier than 6.2, and the official upstream fixes do NOT solve the problem for MediaTek-based devices.
+Kernel version 6.1 was not affected by this regression. The issue has since been fixed upstream in Linux kernel 6.19, with the fix also backported to kernel versions 6.12.66 and 6.18.6, depending on the distribution.
 
-However, this situation has now changed. A custom patched kernel (v7.0.0) has been built that fixes the VIF deauthentication issue for MediaTek chipsets as well. With this kernel, MediaTek adapters can properly perform deauthentication attacks while using VIF interfaces during evil twin attacks.
+**MediaTek chipsets**
 
-As a workaround:
+MediaTek chipsets were historically a special case. Although they are also VIF-capable, they were affected by this issue even in kernel versions earlier than 6.2, and the aforementioned upstream fixes did not address the separate MediaTek driver issue.
 
-- For non-MediaTek chipsets, you can use kernel 6.1 or any kernel version where the fix has been properly backported by your distribution (6.19 or 6.12.66 or 6.18.6)
-- For MediaTek chipsets, you should use the custom 7.0.0 patched kernel, which restores full VIF functionality
+Following the changes related to channel context (`chanctx`) handling, the issue was resolved on the 2.4 GHz band but persisted on the 5 GHz band.
 
-If you’re having trouble finding a suitable kernel, some precompiled kernels (including the custom MediaTek-fixed one) have been uploaded to the repository [airgeddon_deb_packages](https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages) for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the `useful_kernels/kali-parrot` folder:
+Fortunately, this long-standing issue has finally been addressed. The new fix has been successfully tested by the airgeddon team and was merged into the mt76 development branch on December 15, 2026.
 
-[https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages](https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages)
+The fix is currently awaiting integration into the mainline Linux kernel and is expected to be included in **kernel 7.5 or 7.6**, depending on the upstream integration process. The exact version is yet to be confirmed.
 
-You can install the kernel from the downloaded .deb file using the command `dpkg -i <kernel_file.deb>`. After installation, you will need to reboot your system and select the newly installed kernel from your Linux boot menu (typically in the GRUB menu). This way, you’ll be able to enjoy the full potential of your VIF-capable adapters, including MediaTek, while using the patched kernel.
+Until the fix becomes available in an official kernel release, the custom patched kernel (v7.0.0) remains available as a temporary workaround for affected MediaTek users.
+
+Further information:
+
+- [Linux kernel bug report #218763 (resolved)](https://bugzilla.kernel.org/show_bug.cgi?id=218763)
+- [Upstream MediaTek patch series](https://lore.kernel.org/linux-wireless/20261123152154.99634-1-lucid_duck@justthetip.ca/)
+
+**Custom and precompiled kernels**
+
+Some precompiled kernels, including the custom MediaTek-patched kernel, are available in the [airgeddon_deb_packages](https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages) repository for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. They are located in the `useful_kernels/kali-parrot` folder:
+
+https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages
+
+Once the MediaTek fix becomes available in an official kernel release, the custom kernel should no longer be necessary for this particular issue.
 
 #### Mediatek monitor mode regression affecting injection and scanning
 
